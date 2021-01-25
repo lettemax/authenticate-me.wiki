@@ -1,4 +1,4 @@
-Here is our list of features for Aurora:
+Here is our list of features for Robinkarma:
 
 # MVP
 ### 1. Hosting on Heroku
