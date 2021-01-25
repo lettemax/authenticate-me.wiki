@@ -6,9 +6,11 @@ Here is our list of features for Aurora:
 * Sign in, sign out, sign up
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (investing, etc)
-### 3. Investing
-### 4. Adding to watchlist
-### 5. Viewing dashboard 
+### 3. Browsing assets
+### 4. Viewing asset detail 
+### 5. Adding to watchlist
+### 6. Purchasing asset
+### 7. Viewing dashboard 
 * Holdings / karma
 * Project progress
 
