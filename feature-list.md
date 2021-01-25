@@ -6,12 +6,12 @@ Here is our list of features for Robinkarma:
 * Sign in, sign out, sign up
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (investing, etc)
-### 3. Browsing assets
-### 4. Viewing asset detail 
-### 5. Adding to watchlist
-### 6. Purchasing asset
+### 3. Browsing projects
+### 4. Viewing project detail 
+### 5. Adding project to watchlist
+### 6. Purchasing shares in project
 ### 7. Viewing dashboard 
-* Holdings / karma
+* Shares / karma
 * Project progress
 
 
